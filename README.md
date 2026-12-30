@@ -1,6 +1,6 @@
 # ros2-audit-verify
 
-Built by [Star Ridge Systems](https://starridgesystems.com).
+Built by Star Ridge Systems ([starridgesystems.com/robotics](https://starridgesystems.com/robotics)).
 
 **ros2-audit-verify** checks hash-chained JSONL event logs from robots, offline. Each record stores a SHA-256 hash of its contents and the hash of the preceding record. The tool reads one record at a time and reports the first inconsistent line. It requires Python 3.10 or later, uses only the standard library, and does not require a ROS 2 installation.
 
@@ -232,7 +232,7 @@ To report a bug, open an issue in this project's repository with your operating 
 
 ## Need live enforcement?
 
-This verifier is for reviewing logs after a mission. Star Ridge Systems also builds Lodestar for live, fail-closed command gating and Northstar for fleet-wide compliance replay. You can read about both at [starridgesystems.com](https://starridgesystems.com).
+This verifier is for reviewing logs after a mission. Star Ridge Systems also builds Lodestar for live, fail-closed command gating and Northstar for fleet-wide compliance replay. You can read about both at [starridgesystems.com/robotics](https://starridgesystems.com/robotics).
 
 ## License
 

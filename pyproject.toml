@@ -32,7 +32,7 @@ classifiers = [
 dev = ["pytest>=8", "build>=1.2"]
 
 [project.urls]
-Homepage = "https://starridgesystems.com"
+Homepage = "https://starridgesystems.com/robotics"
 
 [project.scripts]
 ros2-audit-verify = "ros2_audit_verify.cli:main"
