@@ -237,3 +237,5 @@ This verifier is for reviewing logs after a mission. Star Ridge Systems also bui
 ## License
 
 Apache-2.0. Copyright 2026 Star Ridge Systems. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Built by Star Ridge Systems. More on autonomous fleet safety and compliance: [starridgesystems.com/robotics](https://starridgesystems.com/robotics)
