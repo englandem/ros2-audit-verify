@@ -1,0 +1,5 @@
+include LICENSE NOTICE README.md ros2-audit-verify.py
+recursive-include examples *
+recursive-include tests *.py
+exclude LAUNCH_POSTS.md
+global-exclude __pycache__ *.py[cod] .DS_Store

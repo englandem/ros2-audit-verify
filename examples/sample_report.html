@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>ros2-audit-verify report: FAIL</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f6f7; color: #1f2933; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 820px; margin: 40px auto; padding: 36px; background: #fff; border: 1px solid #dde2e6; border-radius: 8px; }
+h1 { margin: 0 0 8px; font-size: 28px; }
+h2 { margin: 0 0 12px; font-size: 19px; }
+.meta, footer { color: #52606d; font-size: 14px; }
+.status { display: inline-block; padding: 3px 12px; border-radius: 4px; font-weight: 700; letter-spacing: .04em; }
+.PASS { color: #145c32; background: #e2f3e8; }
+.FAIL { color: #9b1c1c; background: #fde8e8; }
+.error { margin: 24px 0; padding: 20px; border: 1px solid #efb5b5; background: #fff7f7; border-radius: 6px; overflow-wrap: anywhere; }
+.error p { margin: 6px 0; }
+table { width: 100%; border-collapse: collapse; margin: 24px 0; }
+th, td { text-align: left; vertical-align: top; padding: 11px 8px; border-bottom: 1px solid #e4e7eb; overflow-wrap: anywhere; }
+th { width: 34%; font-weight: 600; }
+td { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+.scope { color: #52606d; font-size: 14px; }
+footer { margin-top: 28px; padding-top: 18px; border-top: 1px solid #e4e7eb; }
+a { color: #245b85; }
+@media (max-width: 600px) { main { margin: 0; padding: 20px; border: 0; border-radius: 0; } th, td { display: block; } th { padding-bottom: 0; border: 0; } td { padding-top: 2px; } }
+@media print { body { background: #fff; } main { margin: 0; border: 0; padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Robot event log verification</h1>
+<p class="meta">ros2-audit-verify 0.1.0 | Star Ridge Systems</p>
+<span class="status FAIL">FAIL</span>
+<p>Verification stopped at the first error. Only the valid prefix is counted.</p>
+<section class="error"><h2>First verification error</h2><p><strong>HASH_MISMATCH</strong></p><p>Line: 4</p><p>entry content does not match its hash</p></section>
+<table><tbody>
+<tr><th scope="row">File</th><td>examples/sample_tampered.jsonl</td></tr>
+<tr><th scope="row">Robot</th><td>rover-01</td></tr>
+<tr><th scope="row">Verified records</th><td>3</td></tr>
+<tr><th scope="row">First verified timestamp</th><td>2027-01-04T16:00:00.000Z</td></tr>
+<tr><th scope="row">Last verified timestamp</th><td>2027-01-04T16:00:01.000Z</td></tr>
+<tr><th scope="row">Last verified hash</th><td>2cd8a25516ea8ab3b9bf23b6a6613af2b648a07031ba400f4712ee77c609e2d9</td></tr>
+<tr><th scope="row">External checkpoint</th><td>Not checked. No external checkpoint was supplied.</td></tr>
+</tbody></table>
+<p class="scope">An unkeyed hash chain checks internal consistency. It does not prove who wrote the log. Removing entries from the end or rewriting the entire chain requires an independently stored checkpoint for detection.</p>
+<footer>Built by Star Ridge Systems. For live fail-closed command gating and fleet-wide compliance replay, see Lodestar and Northstar at <a href="https://starridgesystems.com">starridgesystems.com</a>.</footer>
+</main>
+</body>
+</html>

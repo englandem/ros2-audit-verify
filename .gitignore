@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+/demo/
+/report.html
+/sealed.jsonl
+
+# Local launch drafts and release artifacts are not part of the public repository.
+/LAUNCH_POSTS.md
+/release-artifacts/
